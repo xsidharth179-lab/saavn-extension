@@ -76,7 +76,7 @@
     "simple-git-hooks": "^2.12.1",
     "tsc-alias": "^1.8.13",
     "typescript": "^5.8.2",
-    "vitest": "^3.0.9",
+    "vitest": "^5.1.2",
     "wrangler": "^4.6.0"
   }
 }
