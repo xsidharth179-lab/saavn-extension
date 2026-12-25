@@ -75,7 +75,7 @@
     "prettier": "^3.5.3",
     "simple-git-hooks": "^2.12.1",
     "tsc-alias": "^1.8.13",
-    "typescript": "^5.8.2",
+    "typescript": "^7.1.2",
     "vitest": "^3.0.9",
     "wrangler": "^4.6.0"
   }
